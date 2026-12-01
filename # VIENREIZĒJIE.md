@@ -1,5 +1,10 @@
 # VIENREIZĒJIE
 
+## AI hakošanas rīka uzkahošana
+[ARTEX, go hack yourself](https://baldur.dk/blog/artex-go-hack-yourself/)
+
+## Ķēdes vēstule
+[Tas izcili stulbais gadījums, kur nospiežot uz domofona 1, mājai logi izkritīs.](https://www.cert.gov.lv/lv/2025/10/par-kedes-vestulem-lietotne-whatsapp)
 
 ## AI bēgšana no laboratorijas
 [Ko 2026 izbēgšana nozīmē aizstāvjiem?](https://www.mishcon.com/news/when-the-sandbox-wasnt-a-sandbox-what-the-2026-ai-containment-failures-mean-for-defenders)
