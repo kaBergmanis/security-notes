@@ -8,6 +8,9 @@ Uz šo atsaucas likumi. Skatīt pielikumus.
 [Pilnais teksts vairākās valodās](https://gdpr-text.com/lv/)
 [Sodu saraksts](https://www.enforcementtracker.com)
 
+## AI Act
+[Latviski](https://artificialintelligenceact.eu/lv/chapter/1/)
+
 ## MOD dokumentu sagataves
 [Noderīgs sākuma punkts, turklāt savietojams ar valsts prasībām](https://www.cyber.gov.lv/en/node/70)
 
